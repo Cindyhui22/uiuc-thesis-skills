@@ -1,0 +1,6 @@
+interface:
+  display_name: "UIUC Thesis Format Checker"
+  short_description: "Audit UIUC LaTeX thesis format and accessibility"
+  default_prompt: "Use $uofi-thesis-format-checker to audit my LaTeX thesis and final PDF against current UIUC requirements."
+policy:
+  allow_implicit_invocation: true

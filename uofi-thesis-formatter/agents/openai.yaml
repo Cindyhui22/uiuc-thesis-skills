@@ -1,0 +1,6 @@
+interface:
+  display_name: "UIUC Thesis Formatter"
+  short_description: "Propose accessible UIUC LaTeX thesis fixes"
+  default_prompt: "Use $uofi-thesis-formatter to propose fixes for my UIUC thesis audit and draft author-reviewed alternative text."
+policy:
+  allow_implicit_invocation: true
